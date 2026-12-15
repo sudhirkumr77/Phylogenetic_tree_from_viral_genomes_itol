@@ -1,0 +1,9 @@
+TREE_COLORS
+SEPARATOR TAB
+DATA
+LC922663.1|QB399380.1	clade	#6a9bd1	normal	3
+MZ413341.1|QB399381.1	clade	#79b473	normal	3
+JF705860.1|NC_010646.1	clade	#e08a4b	normal	3
+LC364342.1|NC_016995.1	clade	#b07cc6	normal	3
+LC364342.1_ZD-25-777-TS-BS-ZD-25-25-784-TS-BS_S92_consensus	branch	#ffd400	normal	6
+NC_048214.1_SK-3-06-25-E0133-FD_S94_consensus	branch	#ffd400	normal	6

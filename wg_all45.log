@@ -1,0 +1,205 @@
+IQ-TREE version 3.1.4 for Linux x86 64-bit built Sep 29 2026
+Developed by Bui Quang Minh, Thomas Wong, Nhan Ly-Trong, Huaiyan Ren
+Contributed by Lam-Tung Nguyen, Dominik Schrempf, Chris Bielow,
+Olga Chernomor, Michael Woodhams, Diep Thi Hoang, Heiko Schmidt
+
+Host:    DESKTOP-5C26OH7 (AVX2, FMA3, 5 GB RAM)
+Command: iqtree3 -s wg.all45.fasta -m MFP -B 1000 -alrt 1000 -T AUTO --prefix wg_all45
+Seed:    984853 (Using SPRNG - Scalable Parallel Random Number Generator)
+Time:    Tue Dec 15 18:15:50 2026
+Kernel:  AVX+FMA - auto-detect threads (4 CPU cores detected)
+
+Reading alignment file wg.all45.fasta ... Fasta format detected
+Reading fasta file: done in 0.0247061 secs using 46.3% CPU
+Alignment most likely contains DNA/RNA sequences
+Constructing alignment: done in 0.0466862 secs using 289.9% CPU
+Alignment has 45 sequences with 7590 columns, 5692 distinct patterns
+5778 parsimony-informative, 245 singleton sites, 1567 constant sites
+                                                             Gap/Ambiguity  Composition  p-value
+Analyzing sequences: done in 0.00137901 secs using 297.6% CPU
+   1  JF705860.1                                                     0.00%    failed      0.07%
+   2  KR902510.1                                                     0.00%    failed      0.04%
+   3  LC364342.1                                                     0.00%    failed      0.00%
+   4  LC364343.1                                                     0.00%    failed      0.00%
+   5  LC364344.1                                                     0.00%    failed      0.00%
+   6  LC922663.1                                                     0.00%    failed      0.00%
+   7  MT955604.1                                                     0.00%    failed      0.03%
+   8  MW345814.1                                                     0.00%    failed      0.00%
+   9  MW436465.1                                                     0.00%    failed      0.00%
+  10  MZ413341.1                                                     0.00%    failed      0.11%
+  11  NC_010646.1                                                    0.00%    failed      0.00%
+  12  NC_016992.1                                                    0.00%    failed      0.00%
+  13  NC_016993.1                                                    0.00%    failed      0.00%
+  14  NC_016994.1                                                    0.00%    failed      0.00%
+  15  NC_016995.1                                                    0.00%    passed     12.80%
+  16  NC_046965.1                                                    0.00%    failed      0.00%
+  17  NC_048214.1                                                    0.00%    failed      0.00%
+  18  OK067319.1                                                     0.00%    failed      0.00%
+  19  OL311152.1                                                     0.00%    failed      0.00%
+  20  OQ095389.1                                                     0.00%    failed      0.05%
+  21  OQ297692.1                                                     0.00%    failed      0.42%
+  22  OQ297712.1                                                     0.00%    failed      0.27%
+  23  OR208629.1                                                     0.00%    failed      0.22%
+  24  OR208630.1                                                     0.00%    failed      0.00%
+  25  OR346994.1                                                     0.00%    failed      0.00%
+  26  OR960570.1                                                     0.00%    failed      0.19%
+  27  OZ470518.1                                                     0.00%    failed      0.05%
+  28  PP397109.1                                                     0.00%    failed      0.00%
+  29  PQ536709.1                                                     0.00%    failed      0.01%
+  30  PQ821724.1                                                     0.00%    failed      0.01%
+  31  PQ869634.1                                                     0.00%    failed      0.00%
+  32  PV533968.1                                                     0.00%    failed      0.00%
+  33  PV544238.1                                                     0.00%    failed      0.01%
+  34  PV730382.1                                                     0.00%    failed      0.00%
+  35  PX204799.1                                                     0.00%    failed      0.00%
+  36  PX775823.1                                                     0.00%    failed      0.00%
+  37  PZ113107.1                                                     0.00%    failed      0.05%
+  38  PZ113112.1                                                     0.00%    failed      0.00%
+  39  PZ371019.1                                                     0.00%    failed      2.76%
+  40  QB081633.1                                                     0.00%    failed      0.02%
+  41  QB148670.1                                                     0.00%    failed      0.00%
+  42  QB399380.1                                                     0.00%    failed      0.28%
+  43  QB399381.1                                                     0.00%    failed      0.00%
+  44  NC_048214.1_SK-3-06-25-E0133-FD_S94_consensus                  0.00%    failed      0.01%
+  45  LC364342.1_ZD-25-777-TS-BS-ZD-25-25-784-TS-BS_S92_consensus    0.00%    failed      0.00%
+****  TOTAL                                                          0.00%  44 sequences failed composition chi2 test (p-value<5%; df=3)
+Checking for duplicate sequences: done in 0.00831199 secs using 347.4% CPU
+
+
+Create initial parsimony tree by phylogenetic likelihood library (PLL)... 0.074 seconds
+Measuring multi-threading efficiency up to 4 CPU cores
+Increase to 10 rounds for branch lengths
+4 trees examined
+Threads: 1 / Time: 4.445 sec / Speedup: 1.000 / Efficiency: 100% / LogL: -265619
+Threads: 2 / Time: 3.013 sec / Speedup: 1.475 / Efficiency: 74% / LogL: -265619
+Threads: 3 / Time: 2.626 sec / Speedup: 1.692 / Efficiency: 56% / LogL: -265619
+Threads: 4 / Time: 2.634 sec / Speedup: 1.688 / Efficiency: 42% / LogL: -265619
+Determining AUTO threadcount: done in 12.7295 secs using 224.2% CPU
+BEST NUMBER OF THREADS: 3
+
+Perform fast likelihood tree search using GTR+I+G model...
+Estimate model parameters (epsilon = 5.000)
+Perform nearest neighbor interchange...
+Estimate model parameters (epsilon = 1.000)
+1. Initial log-likelihood: -168329.184
+2. Current log-likelihood: -168328.137
+Optimal log-likelihood: -168327.833
+Rate parameters:  A-C: 2.71228  A-G: 4.70199  A-T: 1.83141  C-G: 1.64106  C-T: 6.79168  G-T: 1.00000
+Base frequencies:  A: 0.280  C: 0.183  G: 0.208  T: 0.329
+Proportion of invariable sites: 0.163
+Gamma shape alpha: 1.008
+Parameters optimization took 2 rounds (0.461 sec)
+Time for fast ML tree search: 3.841 seconds
+
+NOTE: ModelFinder requires 104 MB RAM!
+ModelFinder will test up to 968 DNA models (sample size: 7590 epsilon: 0.100) ...
+Akaike Information Criterion:           GTR+F+I+R4
+Corrected Akaike Information Criterion: GTR+F+I+R4
+Bayesian Information Criterion:         GTR+F+I+R4
+Best-fit model: GTR+F+I+R4 chosen according to BIC
+
+All model information printed to wg_all45.model.gz
+CPU time for ModelFinder: 809.285 seconds (0h:13m:29s)
+Wall-clock time for ModelFinder: 279.579 seconds (0h:4m:39s)
+Generating 1000 samples for ultrafast bootstrap (seed: 984853)...
+
+NOTE: 54 MB RAM (0 GB) is required!
+Estimate model parameters (epsilon = 0.100)
+1. Initial log-likelihood: -168283.806
+Optimal log-likelihood: -168283.728
+Rate parameters:  A-C: 2.70417  A-G: 4.69586  A-T: 1.82910  C-G: 1.64065  C-T: 6.81358  G-T: 1.00000
+Base frequencies:  A: 0.280  C: 0.183  G: 0.208  T: 0.329
+Proportion of invariable sites: 0.163
+Site proportion and rates:  (0.193,0.159) (0.272,0.598) (0.241,1.448) (0.131,3.498)
+Parameters optimization took 1 rounds (1.221 sec)
+Wrote distance file to... 
+Computing ML distances based on estimated model parameters...
+Calculating distance matrix: done in 0.0485568 secs using 293.8% CPU
+Computing ML distances took 0.058140 sec (of wall-clock time) 0.161346 sec (of CPU time)
+Setting up auxiliary I and S matrices: done in 0.000163078 secs using 708.2% CPU
+Constructing RapidNJ tree: done in 0.00327611 secs using 226.4% CPU
+Computing RapidNJ tree took 0.006544 sec (of wall-clock time) 0.013537 sec (of CPU time)
+Log-likelihood of RapidNJ tree: -168369.777
+--------------------------------------------------------------------
+|             INITIALIZING CANDIDATE TREE SET                      |
+--------------------------------------------------------------------
+Generating 98 parsimony trees... 6.369 second
+Computing log-likelihood of 98 initial trees ... 9.436 seconds
+Current best score: -168283.728
+
+Do NNI search on 20 best initial trees
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 1: -168283.679
+Iteration 10 / LogL: -168285.707 / Time: 0h:5m:15s
+Iteration 20 / LogL: -168287.078 / Time: 0h:5m:27s
+Finish initializing candidate tree set (4)
+Current best tree score: -168283.679 / CPU time: 43.257
+Number of iterations: 20
+--------------------------------------------------------------------
+|               OPTIMIZING CANDIDATE TREE SET                      |
+--------------------------------------------------------------------
+Iteration 30 / LogL: -168284.381 / Time: 0h:5m:37s (0h:2m:21s left)
+Iteration 40 / LogL: -168283.894 / Time: 0h:5m:49s (0h:1m:48s left)
+Iteration 50 / LogL: -168872.439 / Time: 0h:5m:59s (0h:1m:23s left)
+Log-likelihood cutoff on original alignment: -168367.422
+Iteration 60 / LogL: -168299.092 / Time: 0h:6m:10s (0h:1m:3s left)
+Iteration 70 / LogL: -168286.536 / Time: 0h:6m:22s (0h:0m:46s left)
+Iteration 80 / LogL: -168305.342 / Time: 0h:6m:33s (0h:0m:30s left)
+Iteration 90 / LogL: -168304.463 / Time: 0h:6m:45s (0h:0m:15s left)
+Iteration 100 / LogL: -168286.263 / Time: 0h:6m:57s (0h:0m:1s left)
+Log-likelihood cutoff on original alignment: -168367.422
+NOTE: Bootstrap correlation coefficient of split occurrence frequencies: 1.000
+TREE SEARCH COMPLETED AFTER 102 ITERATIONS / Time: 0h:6m:59s
+
+--------------------------------------------------------------------
+|                    FINALIZING TREE SEARCH                        |
+--------------------------------------------------------------------
+Performs final model parameters optimization
+Estimate model parameters (epsilon = 0.010)
+1. Initial log-likelihood: -168283.679
+2. Current log-likelihood: -168283.642
+3. Current log-likelihood: -168283.610
+4. Current log-likelihood: -168283.585
+5. Current log-likelihood: -168283.564
+6. Current log-likelihood: -168283.550
+7. Current log-likelihood: -168283.536
+8. Current log-likelihood: -168283.520
+9. Current log-likelihood: -168283.509
+Optimal log-likelihood: -168283.508
+Rate parameters:  A-C: 2.70993  A-G: 4.70768  A-T: 1.83212  C-G: 1.64701  C-T: 6.82789  G-T: 1.00000
+Base frequencies:  A: 0.280  C: 0.183  G: 0.208  T: 0.329
+Proportion of invariable sites: 0.163
+Site proportion and rates:  (0.194,0.159) (0.276,0.605) (0.239,1.469) (0.128,3.524)
+Parameters optimization took 9 rounds (4.163 sec)
+BEST SCORE FOUND : -168283.508
+
+Testing tree branches by SH-like aLRT with 1000 replicates...
+5.686 sec.
+Creating bootstrap support values...
+Split supports printed to NEXUS file wg_all45.splits.nex
+Total tree length: 10.155
+
+Total number of iterations: 102
+CPU time used for tree search: 385.978 sec (0h:6m:25s)
+Wall-clock time used for tree search: 135.846 sec (0h:2m:15s)
+Total CPU time used: 1236.319 sec (0h:20m:36s)
+Total wall-clock time used: 430.211 sec (0h:7m:10s)
+
+Computing bootstrap consensus tree...
+Reading input file wg_all45.splits.nex...
+45 taxa and 121 splits.
+Consensus tree written to wg_all45.contree
+Reading input trees file wg_all45.contree
+Log-likelihood of consensus tree: -168283.510
+
+Analysis results written to: 
+  IQ-TREE report:                wg_all45.iqtree
+  Maximum-likelihood tree:       wg_all45.treefile
+  Likelihood distances:          wg_all45.mldist
+
+Ultrafast bootstrap approximation results written to:
+  Split support values:          wg_all45.splits.nex
+  Consensus tree:                wg_all45.contree
+  Screen log file:               wg_all45.log
+
+Date and Time: Tue Dec 15 18:23:01 2026

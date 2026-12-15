@@ -1,0 +1,7 @@
+DATASET_STYLE
+SEPARATOR TAB
+DATASET_LABEL	queries
+COLOR	#ffeb3b
+DATA
+NC_048214.1_SK-3-06-25-E0133-FD_S94_consensus	label	node	#000000	1.5	bold	#ffeb3b
+LC364342.1_ZD-25-777-TS-BS-ZD-25-25-784-TS-BS_S92_consensus	label	node	#000000	1.5	bold	#ffeb3b

@@ -1,0 +1,14 @@
+name: wgtree
+channels: [conda-forge, bioconda]
+dependencies:
+  - mafft=7.526
+  - trimal
+  - iqtree          # original run: IQ-TREE 3.1.4 (binary iqtree3); pin to what `iqtree3 --version` prints on your machine
+  - seqkit
+  - ncbi-datasets-cli
+  - python=3.11
+  - biopython
+  - pandas
+  - openpyxl
+  - lxml
+  - pillow
